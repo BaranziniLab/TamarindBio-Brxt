@@ -1,0 +1,40 @@
+{
+  "name": "tamarindbioagent",
+  "display_name": "TamarindBioAgent",
+  "description": "MCP adapter for Tamarind Bio-style cloud protein, structure, docking, and design workflows with guarded API calls and result provenance.",
+  "version": "0.1.0",
+  "entry_point": "tamarindbioagent",
+  "repository": "https://github.com/BaranziniLab/TamarindBioAgent",
+  "license": "Apache-2.0",
+  "tools_count": 6,
+  "env_vars": [
+    {
+      "key": "TAMARIND_API_BASE_URL",
+      "required": false,
+      "auto_propagate": true,
+      "description": "Override base URL for a Tamarind-compatible API",
+      "secret": false
+    },
+    {
+      "key": "TAMARIND_API_KEY",
+      "required": false,
+      "auto_propagate": false,
+      "description": "Optional Tamarind API key",
+      "secret": true
+    },
+    {
+      "key": "TAMARIND_LOG_LEVEL",
+      "required": false,
+      "auto_propagate": true,
+      "default": "INFO",
+      "description": "Logging level",
+      "secret": false
+    }
+  ],
+  "skills": [
+    {
+      "name": "tamarind-bio",
+      "description": "Use TamarindBioAgent for Tamarind Bio-style cloud protein and molecular workflows workflows with guarded API access."
+    }
+  ]
+}

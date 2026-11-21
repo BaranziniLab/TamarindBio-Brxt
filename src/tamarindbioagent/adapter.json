@@ -1,0 +1,88 @@
+{
+  "kit_spec": 1,
+  "service": "tamarind",
+  "service_title": "Tamarind Bio",
+  "kind": "adapter",
+  "log_level_env": "TAMARIND_LOG_LEVEL",
+  "instructions": "Submitting jobs uses the person's Tamarind quota. Validate and estimate a job with the read routes first, show the result, and use tamarind_write only when they approve. Service accounts, custom tools and project administration are not offered.",
+  "targets": [
+    {
+      "name": "tamarind",
+      "title": "Tamarind Bio API",
+      "base_url": "https://app.tamarind.bio/api",
+      "credential": {
+        "env": "TAMARIND_API_KEY",
+        "scheme": "header",
+        "header_name": "x-api-key"
+      },
+      "get_routes": [
+        "/**"
+      ],
+      "read_post_routes": [
+        "/result",
+        "/validate-job",
+        "/estimate-job",
+        "/validate-assay",
+        "/estimate-assay",
+        "/jobs/search",
+        "/molecules/search",
+        "/pipelines/validate",
+        "/pipelines/estimate"
+      ],
+      "write_routes": [
+        {
+          "method": "POST",
+          "path": "/submit-job"
+        },
+        {
+          "method": "POST",
+          "path": "/submit-batch"
+        },
+        {
+          "method": "POST",
+          "path": "/submit-pipeline"
+        },
+        {
+          "method": "POST",
+          "path": "/run-pipeline"
+        },
+        {
+          "method": "POST",
+          "path": "/pipelines/submit"
+        },
+        {
+          "method": "POST",
+          "path": "/finetune"
+        },
+        {
+          "method": "POST",
+          "path": "/submit-assay"
+        },
+        {
+          "method": "POST",
+          "path": "/cancel-assay"
+        },
+        {
+          "method": "POST",
+          "path": "/stop-job"
+        },
+        {
+          "method": "POST",
+          "path": "/rerun-job"
+        },
+        {
+          "method": "DELETE",
+          "path": "/delete-job"
+        }
+      ],
+      "documentation": "https://app.tamarind.bio/api-docs",
+      "examples": [
+        "/tools",
+        "/jobs",
+        "/files"
+      ]
+    }
+  ],
+  "id": "tamarindbioagent",
+  "display_name": "TamarindBioAgent"
+}

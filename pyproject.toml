@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "tamarindbioagent"
-version = "0.2.0"
+version = "0.2.1"
 description = "Read Tamarind Bio tools, jobs, files and results, and make writes that Biorouter asks you to approve. Your key goes only to app.tamarind.bio."
 readme = "README.md"
 license = {text = "Apache-2.0"}

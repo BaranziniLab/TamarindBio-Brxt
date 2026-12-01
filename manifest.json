@@ -2,7 +2,7 @@
   "name": "tamarindbioagent",
   "display_name": "TamarindBioAgent",
   "description": "Read Tamarind Bio tools, jobs, files and results, and make writes that Biorouter asks you to approve. Your key goes only to app.tamarind.bio.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "entry_point": "tamarindbioagent",
   "repository": "https://github.com/BaranziniLab/TamarindBioAgent",
   "license": "Apache-2.0",
@@ -29,5 +29,10 @@
       "name": "tamarind-bio",
       "description": "How to call TamarindBioAgent's tools to read tools, jobs and results."
     }
-  ]
+  ],
+  "credits": {
+    "origin": "in-house",
+    "line": "Made by the Baranzini Lab (Wanjun Gu, UCSF).",
+    "curated_by": "Curated and organized by Wanjun Gu, Baranzini Lab, UCSF."
+  }
 }

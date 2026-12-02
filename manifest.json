@@ -2,7 +2,7 @@
   "name": "tamarindbioagent",
   "display_name": "TamarindBioAgent",
   "description": "Read Tamarind Bio tools, jobs, files and results, and make writes that Biorouter asks you to approve. Your key goes only to app.tamarind.bio.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "entry_point": "tamarindbioagent",
   "repository": "https://github.com/BaranziniLab/TamarindBioAgent",
   "license": "Apache-2.0",
